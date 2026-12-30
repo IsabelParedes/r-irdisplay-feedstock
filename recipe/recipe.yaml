@@ -12,7 +12,7 @@ source:
   sha256: 6ea9ae9f836143d42d19d5b7fc351371a09f465d230a36ce2781e46040e7040d
 
 build:
-  number: 5
+  number: 6
   noarch: generic
   script: R CMD INSTALL --build .
   dynamic_linking:
